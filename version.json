@@ -1,17 +1,23 @@
 {
   "version": "v4.0.3",
-  "build_id": "20261129_211505",
-  "display_version": "v4.0.3 (Build 29-11-2026 21h15)",
-  "released_at": "2026-11-29 21:15:05",
+  "build_id": "20261130_015554",
+  "display_version": "v4.0.3 (Build 30-11-2026 01h55)",
+  "released_at": "2026-11-30 01:55:54",
   "is_cumulative": true,
   "force_update": false,
-  "patch_url": "https://raw.githubusercontent.com/hoanguyen1081996-hue/veo3-ota-release/4ecd3a5567aa60cc2619cd17fe200aa57a03fd6d/veo3_patch.bin",
-  "patch_sha256": "fffd9aff7700d879364a29cca23db1766b4e14d5a96b7e4a1bcda345c7c598e2",
-  "zip_sha256": "fa1f240591f1ffffc2f9e44d2421cab68be1c48b36595d6d96ce8bd4a669c4ed",
-  "patch_size_bytes": 965394,
+  "patch_url": "https://raw.githubusercontent.com/hoanguyen1081996-hue/veo3-ota-release/08684ecfe0571555f32ee8108e6e6a1795b8d524/veo3_patch.bin",
+  "patch_sha256": "ebb074559b86564b62330e5821c1915c354519d6b347d2bfda66699c0c81ce6d",
+  "zip_sha256": "1ec68bdc9be4f142cdefc19c5c0004ec7da2be1105ca302710b05ec1f5f171d4",
+  "patch_size_bytes": 968951,
   "files_count": 60,
-  "changelog": "OTA #57: Fix Part 2 400 INVALID_ARGUMENT upload error (4:2:0 JPEG + decode check + calm-frame self-heal), 24h 429 quarantine (reset on Restart/Reset Nghi/Mo khoa), strict cookie isolation & atomic thread-safe locks",
+  "changelog": "OTA #58: Fix Flow HTTP 410 labs.google auth/session deprecation (flow.google.com SNlM0e/bl/fsid + ServiceLogin passive cookie mint), rescue NanoAI AT-token errors (0 Credit) across payload variants and account-scoped as29s CDN fallback, fix worker cookie checker, fail-closed login redirect handling and thread-safe locks",
   "release_history": [
+    {
+      "build_id": "20261130_015554",
+      "display_version": "v4.0.3 (Build 30-11-2026 01h55)",
+      "released_at": "2026-11-30 01:55:54",
+      "changelog": "OTA #58: Fix Flow HTTP 410 labs.google auth/session deprecation (flow.google.com SNlM0e/bl/fsid + ServiceLogin passive cookie mint), rescue NanoAI AT-token errors (0 Credit) across payload variants and account-scoped as29s CDN fallback, fix worker cookie checker, fail-closed login redirect handling and thread-safe locks"
+    },
     {
       "build_id": "20261129_211505",
       "display_version": "v4.0.3 (Build 29-11-2026 21h15)",
@@ -155,12 +161,6 @@
       "display_version": "v4.0.3 (Build 17-11-2026 00h14)",
       "released_at": "2026-11-17 00:14:35",
       "changelog": "Nâng cấp Ảnh Master MC 4K (=s4096 4:4:4), chống sót ảnh khi Gemini trả kèm văn bản/đa ngôn ngữ, nâng mỏ neo Video Full HD 1920px & cắt Frame nét nhất (Laplacian Sharpness)."
-    },
-    {
-      "build_id": "20261116_224819",
-      "display_version": "v4.0.3 (Build 16-11-2026 22h48)",
-      "released_at": "2026-11-16 22:48:19",
-      "changelog": "OTA #33: Triệt tiêu kẹt tab Muse trắng trang (Blank DOM) & tự động xoay vòng đủ 10/10 Chrome Muse sẵn sàng trong < 42s"
     }
   ]
 }
