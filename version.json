@@ -1,17 +1,23 @@
 {
   "version": "v4.0.3",
-  "build_id": "20261130_015554",
-  "display_version": "v4.0.3 (Build 30-11-2026 01h55)",
-  "released_at": "2026-11-30 01:55:54",
+  "build_id": "20261203_013131",
+  "display_version": "v4.0.3 (Build 03-12-2026 01h31)",
+  "released_at": "2026-12-03 01:31:31",
   "is_cumulative": true,
   "force_update": false,
-  "patch_url": "https://raw.githubusercontent.com/hoanguyen1081996-hue/veo3-ota-release/08684ecfe0571555f32ee8108e6e6a1795b8d524/veo3_patch.bin",
-  "patch_sha256": "ebb074559b86564b62330e5821c1915c354519d6b347d2bfda66699c0c81ce6d",
-  "zip_sha256": "1ec68bdc9be4f142cdefc19c5c0004ec7da2be1105ca302710b05ec1f5f171d4",
-  "patch_size_bytes": 968951,
+  "patch_url": "https://raw.githubusercontent.com/hoanguyen1081996-hue/veo3-ota-release/667bcf97b3472f710c314845d45b50a35ece1e5a/veo3_patch.bin",
+  "patch_sha256": "5d303cf1e26622be04162ec316839facadc5921609560a9063090cbfea5835b0",
+  "zip_sha256": "b201c6f9325669691ac681015ebce7bf275d967cd394d481a089ca5df756becf",
+  "patch_size_bytes": 973196,
   "files_count": 60,
-  "changelog": "OTA #58: Fix Flow HTTP 410 labs.google auth/session deprecation (flow.google.com SNlM0e/bl/fsid + ServiceLogin passive cookie mint), rescue NanoAI AT-token errors (0 Credit) across payload variants and account-scoped as29s CDN fallback, fix worker cookie checker, fail-closed login redirect handling and thread-safe locks",
+  "changelog": "OTA #59: Vá lỗi máy khách chỉ cào được 1 ảnh Shopee ([THIẾU ẢNH 2]) khi bật Proxy/VPN hệ thống hoặc dán lô 2.000 link rút gọn Affiliate; bổ sung đọc ảnh phân loại, khôi phục shop_id tự động & khóa chống SSRF.",
   "release_history": [
+    {
+      "build_id": "20261203_013131",
+      "display_version": "v4.0.3 (Build 03-12-2026 01h31)",
+      "released_at": "2026-12-03 01:31:31",
+      "changelog": "OTA #59: Vá lỗi máy khách chỉ cào được 1 ảnh Shopee ([THIẾU ẢNH 2]) khi bật Proxy/VPN hệ thống hoặc dán lô 2.000 link rút gọn Affiliate; bổ sung đọc ảnh phân loại, khôi phục shop_id tự động & khóa chống SSRF."
+    },
     {
       "build_id": "20261130_015554",
       "display_version": "v4.0.3 (Build 30-11-2026 01h55)",
@@ -155,12 +161,6 @@
       "display_version": "v4.0.3 (Build 18-11-2026 22h15)",
       "released_at": "2026-11-18 22:15:38",
       "changelog": "OTA #35: Vá dứt điểm lỗi Token Veo 401 (xác thực Google tokeninfo >=15p, tự gia hạn 0-Chrome 3598s, chặn lặp hạn giả) & triệt tiêu lỗi mạng yếu Write Timeout (nén chuẩn HD <=190KB + đẩy qua HTTP/2 curl_cffi nhanh gấp 5-7x)."
-    },
-    {
-      "build_id": "20261117_001435",
-      "display_version": "v4.0.3 (Build 17-11-2026 00h14)",
-      "released_at": "2026-11-17 00:14:35",
-      "changelog": "Nâng cấp Ảnh Master MC 4K (=s4096 4:4:4), chống sót ảnh khi Gemini trả kèm văn bản/đa ngôn ngữ, nâng mỏ neo Video Full HD 1920px & cắt Frame nét nhất (Laplacian Sharpness)."
     }
   ]
 }
