@@ -1,17 +1,23 @@
 {
   "version": "v4.0.3",
-  "build_id": "20261203_173548",
-  "display_version": "v4.0.3 (Build 03-12-2026 17h35)",
-  "released_at": "2026-12-03 17:35:48",
+  "build_id": "20261203_221948",
+  "display_version": "v4.0.3 (Build 03-12-2026 22h19)",
+  "released_at": "2026-12-03 22:19:48",
   "is_cumulative": true,
   "force_update": false,
-  "patch_url": "https://raw.githubusercontent.com/hoanguyen1081996-hue/veo3-ota-release/cce225704542c9711023ce88e74412bc6a0d5b53/veo3_patch.bin",
-  "patch_sha256": "481362753d77c1d5f1f5d1943d4181f6d89500164b485d00261b60c25dee4e19",
-  "zip_sha256": "dfa6c6cc6e97a2065adf04f3051e08480c224ad45179a9bdf83256165c73d398",
-  "patch_size_bytes": 992440,
+  "patch_url": "https://raw.githubusercontent.com/hoanguyen1081996-hue/veo3-ota-release/e252abb1742acdad27fb78a6e573aa8d7b87a000/veo3_patch.bin",
+  "patch_sha256": "35db4b9f4e6eb03bcfb61da7391a9daabf54a06694ada1ea7046cac2f8c64ca3",
+  "zip_sha256": "688341a756aeaac0fcc5f268f60317a9b04cc2d24dab2b589907831545fb27b6",
+  "patch_size_bytes": 998361,
   "files_count": 61,
-  "changelog": "OTA #61: Thêm nút gỡ khóa danh sách Profile Muse bị hủy video, hiển thị số lượng Token Muse còn lại trên từng tài khoản, và tự động chữa lành lỗi SQLite disk I/O khi khởi động.",
+  "changelog": "OTA #62: Cứu dữ liệu phân trang 4KB và tự chuyển hướng DB sạch khi ổ đĩa máy khách dính lỗi NTFS WinError 1392 (file or directory is corrupted and unreadable).",
   "release_history": [
+    {
+      "build_id": "20261203_221948",
+      "display_version": "v4.0.3 (Build 03-12-2026 22h19)",
+      "released_at": "2026-12-03 22:19:48",
+      "changelog": "OTA #62: Cứu dữ liệu phân trang 4KB và tự chuyển hướng DB sạch khi ổ đĩa máy khách dính lỗi NTFS WinError 1392 (file or directory is corrupted and unreadable)."
+    },
     {
       "build_id": "20261203_173548",
       "display_version": "v4.0.3 (Build 03-12-2026 17h35)",
@@ -155,12 +161,6 @@
       "display_version": "v4.0.3 (Build 19-11-2026 20h34)",
       "released_at": "2026-11-19 20:34:56",
       "changelog": "OTA #38: Tich hop Che do 2 Tao Anh Muse AI 2K/4K + 0-Chrome Noise XX Protocol (cach ly hang doi .image_queue, kho phien 48h MuseSessionStore tu dong gia han & dong bo nguoc Cookie Chrome Cot 3, chong trung job da luong, tuong thich 100% Portable)"
-    },
-    {
-      "build_id": "20261119_132324",
-      "display_version": "v4.0.3 (Build 19-11-2026 13h23)",
-      "released_at": "2026-11-19 13:23:24",
-      "changelog": "OTA #37: Khac phuc triet de loi chay khong ra video sau cap nhat (tu mo khoa Cot 1 veo3_unsupported, tu bat tao anh MC, khoi phuc trich xuat Token Flow localStorage, chong lap 401 & ho tro ID Profile ngan)"
     }
   ]
 }
