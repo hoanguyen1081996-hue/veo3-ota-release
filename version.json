@@ -1,17 +1,23 @@
 {
   "version": "v4.0.3",
-  "build_id": "20261203_013131",
-  "display_version": "v4.0.3 (Build 03-12-2026 01h31)",
-  "released_at": "2026-12-03 01:31:31",
+  "build_id": "20261203_162251",
+  "display_version": "v4.0.3 (Build 03-12-2026 16h22)",
+  "released_at": "2026-12-03 16:22:51",
   "is_cumulative": true,
   "force_update": false,
-  "patch_url": "https://raw.githubusercontent.com/hoanguyen1081996-hue/veo3-ota-release/667bcf97b3472f710c314845d45b50a35ece1e5a/veo3_patch.bin",
-  "patch_sha256": "5d303cf1e26622be04162ec316839facadc5921609560a9063090cbfea5835b0",
-  "zip_sha256": "b201c6f9325669691ac681015ebce7bf275d967cd394d481a089ca5df756becf",
-  "patch_size_bytes": 973196,
-  "files_count": 60,
-  "changelog": "OTA #59: Vá lỗi máy khách chỉ cào được 1 ảnh Shopee ([THIẾU ẢNH 2]) khi bật Proxy/VPN hệ thống hoặc dán lô 2.000 link rút gọn Affiliate; bổ sung đọc ảnh phân loại, khôi phục shop_id tự động & khóa chống SSRF.",
+  "patch_url": "https://raw.githubusercontent.com/hoanguyen1081996-hue/veo3-ota-release/63176008c6a281a0dfb3d665e9fd4ca471b11f88/veo3_patch.bin",
+  "patch_sha256": "f5dab42ff67d8b7ab829ccd8ce5804141c9fa2482ffa2e19bcc4bb69b489f538",
+  "zip_sha256": "103da44d6223e6a5ec35aa083261b5b626b054c58dbfeaa4103fa6245ebdec86",
+  "patch_size_bytes": 979991,
+  "files_count": 61,
+  "changelog": "OTA #60: Vá dứt điểm lỗi SSL curl: (77) khi máy khách đặt thư mục Tiếng Việt có dấu hoặc lỗi biến môi trường chứng chỉ, khôi phục 100% Muse AI Ảnh 0-Chrome & cấp quyền OAuth2 ya29.",
   "release_history": [
+    {
+      "build_id": "20261203_162251",
+      "display_version": "v4.0.3 (Build 03-12-2026 16h22)",
+      "released_at": "2026-12-03 16:22:51",
+      "changelog": "OTA #60: Vá dứt điểm lỗi SSL curl: (77) khi máy khách đặt thư mục Tiếng Việt có dấu hoặc lỗi biến môi trường chứng chỉ, khôi phục 100% Muse AI Ảnh 0-Chrome & cấp quyền OAuth2 ya29."
+    },
     {
       "build_id": "20261203_013131",
       "display_version": "v4.0.3 (Build 03-12-2026 01h31)",
@@ -155,12 +161,6 @@
       "display_version": "v4.0.3 (Build 18-11-2026 23h19)",
       "released_at": "2026-11-18 23:19:36",
       "changelog": "OTA #36: Fix client Task-not-found 0s poll loop & 401 shadowing, flow.google.com OAuth2 minting, and Gemini IP refusal isolation"
-    },
-    {
-      "build_id": "20261118_221538",
-      "display_version": "v4.0.3 (Build 18-11-2026 22h15)",
-      "released_at": "2026-11-18 22:15:38",
-      "changelog": "OTA #35: Vá dứt điểm lỗi Token Veo 401 (xác thực Google tokeninfo >=15p, tự gia hạn 0-Chrome 3598s, chặn lặp hạn giả) & triệt tiêu lỗi mạng yếu Write Timeout (nén chuẩn HD <=190KB + đẩy qua HTTP/2 curl_cffi nhanh gấp 5-7x)."
     }
   ]
 }
