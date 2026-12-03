@@ -1,17 +1,23 @@
 {
   "version": "v4.0.3",
-  "build_id": "20261203_162251",
-  "display_version": "v4.0.3 (Build 03-12-2026 16h22)",
-  "released_at": "2026-12-03 16:22:51",
+  "build_id": "20261203_173548",
+  "display_version": "v4.0.3 (Build 03-12-2026 17h35)",
+  "released_at": "2026-12-03 17:35:48",
   "is_cumulative": true,
   "force_update": false,
-  "patch_url": "https://raw.githubusercontent.com/hoanguyen1081996-hue/veo3-ota-release/63176008c6a281a0dfb3d665e9fd4ca471b11f88/veo3_patch.bin",
-  "patch_sha256": "f5dab42ff67d8b7ab829ccd8ce5804141c9fa2482ffa2e19bcc4bb69b489f538",
-  "zip_sha256": "103da44d6223e6a5ec35aa083261b5b626b054c58dbfeaa4103fa6245ebdec86",
-  "patch_size_bytes": 979991,
+  "patch_url": "https://raw.githubusercontent.com/hoanguyen1081996-hue/veo3-ota-release/cce225704542c9711023ce88e74412bc6a0d5b53/veo3_patch.bin",
+  "patch_sha256": "481362753d77c1d5f1f5d1943d4181f6d89500164b485d00261b60c25dee4e19",
+  "zip_sha256": "dfa6c6cc6e97a2065adf04f3051e08480c224ad45179a9bdf83256165c73d398",
+  "patch_size_bytes": 992440,
   "files_count": 61,
-  "changelog": "OTA #60: Vá dứt điểm lỗi SSL curl: (77) khi máy khách đặt thư mục Tiếng Việt có dấu hoặc lỗi biến môi trường chứng chỉ, khôi phục 100% Muse AI Ảnh 0-Chrome & cấp quyền OAuth2 ya29.",
+  "changelog": "OTA #61: Thêm nút gỡ khóa danh sách Profile Muse bị hủy video, hiển thị số lượng Token Muse còn lại trên từng tài khoản, và tự động chữa lành lỗi SQLite disk I/O khi khởi động.",
   "release_history": [
+    {
+      "build_id": "20261203_173548",
+      "display_version": "v4.0.3 (Build 03-12-2026 17h35)",
+      "released_at": "2026-12-03 17:35:48",
+      "changelog": "OTA #61: Thêm nút gỡ khóa danh sách Profile Muse bị hủy video, hiển thị số lượng Token Muse còn lại trên từng tài khoản, và tự động chữa lành lỗi SQLite disk I/O khi khởi động."
+    },
     {
       "build_id": "20261203_162251",
       "display_version": "v4.0.3 (Build 03-12-2026 16h22)",
@@ -155,12 +161,6 @@
       "display_version": "v4.0.3 (Build 19-11-2026 13h23)",
       "released_at": "2026-11-19 13:23:24",
       "changelog": "OTA #37: Khac phuc triet de loi chay khong ra video sau cap nhat (tu mo khoa Cot 1 veo3_unsupported, tu bat tao anh MC, khoi phuc trich xuat Token Flow localStorage, chong lap 401 & ho tro ID Profile ngan)"
-    },
-    {
-      "build_id": "20261118_231936",
-      "display_version": "v4.0.3 (Build 18-11-2026 23h19)",
-      "released_at": "2026-11-18 23:19:36",
-      "changelog": "OTA #36: Fix client Task-not-found 0s poll loop & 401 shadowing, flow.google.com OAuth2 minting, and Gemini IP refusal isolation"
     }
   ]
 }
